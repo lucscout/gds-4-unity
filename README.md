@@ -13,5 +13,3 @@ This project requires Unity (2020.3+) to build and run. Clone this repository an
 
 ## Credits
 - [Starter Assets - Third Person Character Controller](https://assetstore.unity.com/packages/essentials/starter-assets-third-person-character-controller-196526)
-
-Created, designed, and developed by [Lucas Coutinho](https://lucascoutinho.dev). Open sourced under the [MIT](https://github.com/lucscout/gds-4-unity/blob/main/LICENSE) license ❤️.
